@@ -28,7 +28,7 @@
 
             <meta-data
                 android:name="android.support.customtabs.trusted.DEFAULT_URL"
-                android:value="https://reda-hello-school.github.io/english-grade-1/" />
+                android:value="https://reda-hello-school.github.io/connect-plus/drawn2/nav.html" />
             <meta-data
                 android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR"
                 android:resource="@color/colorPrimary" />
@@ -46,7 +46,7 @@
                 android:value="300" />
             <meta-data
                 android:name="android.support.customtabs.trusted.FILE_PROVIDER_AUTHORITY"
-                android:value="com.reda.englishgrade1.fileprovider" />
+                android:value="com.reda.connectplusg1.fileprovider" />
         </activity>
 
         <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" />
@@ -58,7 +58,7 @@
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="com.reda.englishgrade1.fileprovider"
+            android:authorities="com.reda.connectplusg1.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
