@@ -7,9 +7,8 @@ https://reda-hello-school.github.io/connect-plus/ , opening on the units page
 - Package: com.reda.connectplusg1, version 1.0 (versionCode 1)
 - App name and launcher icon: "Connect Plus G1", the app's own icon
 - Only permission: INTERNET (normal, no prompt)
-- Built and signed in GitHub Actions. The signing key is stored encrypted
-  (`signing/keystore.jks.enc`); the passphrase is the repository secret
-  `KEYSTORE_PASS`.
+- Built and signed by the project owner; the signing key is not published
+  in this repository.
 - Digital Asset Links are served from
   https://reda-hello-school.github.io/.well-known/assetlinks.json
   (package com.reda.connectplusg1).
